@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+        body {
+            background: linear-gradient(to right, #00c6ff, #f3a52f)
+        }
+
+        h1 {
+            text-align: center;
+            color: lightcoral;
+        }
+
+        button {
+            color: rgb(185, 185, 32);
+            width: 10%;
+            margin-left: 10%;
+        }
+
+        #output {
+            background-color: whitesmoke;
+            margin-top: 120px;
+            margin-left: 200px;
+            width: 300px;
+            height: 50px;
+            text-align: center;
+            align-content: center;
+            font-weight: bold;
+            border-radius: 40px;
+        }
+
+        #result {
+            background-color: whitesmoke;
+            margin-top: 60px;
+            margin-left: 200px;
+            width: 300px;
+            height: 25px;
+            text-align: center;
+            align-content: center;
+            font-weight: bold;
+            border-radius: 40px;
+        }
+
+        #butt {
+            margin-left: 310px;
+            margin-top: 60px;
+
+        }
+
+        #show {
+            background-color: whitesmoke;
+            margin-top: 60px;
+            margin-left: 250px;
+            width: 200px;
+            height: 80px;
+            text-align: center;
+            align-content: center;
+            font-weight: bold;
+            border-radius: 40px;
+        }
+    </style>
+</head>
+
+<body>
+    <h1>Arrays</h1>
+
+    <button type="button" onclick="addfc()">Push</button>
+    <button type="button" onclick="popup()">Popup</button>
+    <button type="button" onclick="remove()">Shift</button>
+    <button type="button" onclick="plus()">Unshift</button>
+
+    <p id="output"></p>
+    <p id="result"></p>
+    <button onclick="showItem()" id="butt">Show</button>
+    <p id="show"></p>
+
+
+
+    <script>
+        let amount = ["100", "200", "300", "400", "500"];
+
+
+        // Array function using push
+
+        function addfc() {
+            var a = 600;
+            amount.push(a)
+            document.getElementById("output").innerText = amount;
+            document.getElementById("result").innerText = "Added value:" + a + ".";
+
+
+        }
+
+        // Array function using pop
+
+        function popup() {
+            let a = amount.pop();
+            document.getElementById("output").innerText = amount;
+            document.getElementById("result").innerText = "Removed Value:" + a + ".";
+
+        }
+
+
+        // Array function using shift
+
+        function remove() {
+            let a = amount.shift();
+            document.getElementById("output").innerText = amount;
+            document.getElementById("result").innerText = "Removed Value:" + a + ".";
+
+        }
+
+        // Array function using unshift
+
+        function plus() {
+            var b = 99
+            amount.unshift(b);
+            document.getElementById("output").innerText = amount;
+            document.getElementById("result").innerText = "Removed Value:" + b + ".";
+
+        }
+
+        // Forloop Using Array operation 
+
+        function showItem() {
+            let movies = ["Kaithi", "Leo", "Vikram"];
+            let short = document.getElementById('show');
+            short.innerHTML = "";
+
+                movies.push("coolie");
+
+                movies.pop();
+
+                movies.shift();
+
+                movies.unshift("loki");
+
+            for(let i = 0; i <= movies.length; i++){
+                show.innerHTML += movies[i]+ "<br>";
+            }
+            }
+    </script>
+</body>
+
+</html>
